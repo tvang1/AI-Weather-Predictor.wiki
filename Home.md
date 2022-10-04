@@ -6,5 +6,5 @@ A Machine Learning Project for Full Stack Development. Uses SciKit-Learn API as 
 
 ## News
 
-**10-4-2022**
+### 10-4-2022
 Beginning of documentation. There is a lot to do. I will organize documentation for the foreseeable future and make it easier for others interested in this project to know how the code is working.
